@@ -7,6 +7,10 @@ title: Research
 
 ## 2026
 
+* **Development of A Multi-Organ Single-Cell Atlas of Systemic Sclerosis Reveals Shared and Tissue-Specific Pathogenic Pathways** <br>
+C. Iperi, C. Geiss, M. Lugar, P. Stauffer, N. Vlachogiannis, A. Hofman, A. Khmelevskaya, P. Sfikakis, A.-M. Hoffmann-Vold, R. Micheroli, **C. Seiler**, O. Distler, C. Ospelt, and M. Elhai <br>
+[bioRxiv](https://doi.org/10.64898/2026.10.26.761913)
+
 * **Developing High Content Imaging Functional Panels to Characterize Synovial Fibroblasts in Rheumatoid Arthritis** <br>
 P. Laphanuwat, E. Ezen, **C. Seiler**, and C. Ospelt <br>
 [bioRxiv](https://doi.org/10.64898/2026.06.23.733987)
